@@ -1,0 +1,23 @@
+{
+  "name": "shattered",
+  "version": "1.0.0",
+  "description": "A CLI companion for fans of the Cosmere. Quotes, Radiant orders, metal arts, and meditations.",
+  "main": "src/index.js",
+  "bin": {
+    "shattered": "src/index.js"
+  },
+  "scripts": {
+    "shattered": "node src/index.js"
+  },
+  "keywords": [
+    "cosmere",
+    "brandon-sanderson",
+    "cli",
+    "stormlight-archive",
+    "mistborn"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^15.0.0"
+  }
+}
